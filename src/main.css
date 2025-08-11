@@ -1,0 +1,31 @@
+.main-div {
+    box-sizing: border-box;
+    background-color: coral;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+.div-container {
+    display: flex;
+    justify-content: end;
+}
+
+.close-btn {
+    background: none;
+    border-radius: 8px;
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    transition: all 1s ease;
+}
+
+.close-btn:hover {
+    background: darkred;
+    transition: all 0.15s ease;
+}
